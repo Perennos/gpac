@@ -116,6 +116,7 @@ static void form_apply(FormStack *st, const char *constraint, u32 *group_idx, u3
 {
 	Float val;
 	if (!constraint || !strlen(constraint)) return;
+	if (!count) return;
 
 	/*SHin*/
 	if (!strnicmp(constraint, "SHin", 4)) {
